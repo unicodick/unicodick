@@ -19,7 +19,7 @@ lazy to publish my projects for public (or maybe my code just shit lol..)
 
 ## projects
 
-- [`shitfilms`](https://m.unic.pw) - movie search engine preferred for CIS community  
+- [`shitfilms`](https://mv.unic.lol) - movie search engine preferred for CIS community  
   > 1,600+ movies watched
 
 ## contact

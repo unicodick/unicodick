@@ -12,20 +12,4 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠦⣀⠀⠀⠀⠀⠀⢀⣤⡟⠉⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠉⠉⠉⠉⠙⠛⠓⠒⠲⠿⢍⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
-# hello
-
-i hate go, but write on go and ts.  
-lazy to publish my projects for public (or maybe my code just shit lol..)
-
-## projects
-
-- [`shitfilms`](https://mv.unic.lol) - movie search engine preferred for CIS community  
-  > 1,600+ movies watched
-
-## contact
-
-**discord:** [unicodick](https://discord.com/users/606522922240180249)  
-**telegram:** [@unicodick](https://t.me/unicodick)  
-
-**bsky:** [idontshitpost.lol](https://bsky.app/profile/idontshitpost.lol) - reply once per week  
-**email:** [hello@unic.pw](mailto:hello@unic.pw)
+i hate go
